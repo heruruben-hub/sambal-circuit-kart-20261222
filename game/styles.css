@@ -1,0 +1,63 @@
+/* Sambal Circuit page shell: the game canvas letterboxed on a dusk gradient. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #274b73 0%, #16283f 55%, #0b1626 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #eaf2f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+  padding: 10px;
+  text-align: center;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(255, 209, 102, 0.25);
+  background: #63b3d9;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Screenshot staging (?shot=…): canvas fills the 1280x720 frame exactly. */
+body.shot #stage {
+  width: 1280px;
+  padding: 0;
+}
+
+body.shot #game {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.shot #hint {
+  display: none;
+}
+
+#hint {
+  margin: 10px 0 2px;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: rgba(234, 242, 248, 0.72);
+}
