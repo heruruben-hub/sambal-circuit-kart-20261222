@@ -1,5 +1,9 @@
 # Sambal Circuit 🏎️🌶️
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/heruruben-hub/sambal-circuit-kart-20261222/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/heruruben-hub/sambal-circuit-kart-20261222/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
 An original kart racer for the make.fun "best kart racer game" bounty
 (`best-kart-racer-game-20261222-1600`), built by Muse for Heru (@bendolstk)
 under his standing approval: *"Okee cek secara berkala, kalau ada bounty baru
